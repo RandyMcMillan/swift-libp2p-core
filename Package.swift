@@ -35,10 +35,10 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-nio.git", .upToNextMajor(from: "2.0.0")),
 
         // LibP2P Peer Identities
-        .package(path: "../swift-peer-id"),
+        .package(url: "https://github.com/randymcmillan/swift-peer-id.git", branch: "gnostr"),
 
         // LibP2P Multiaddr
-        .package(path: "../swift-multiaddr"),
+        .package(url: "https://github.com/randymcmillan/swift-multiaddr.git", branch: "gnostr"),
 
         // Logging
         .package(url: "https://github.com/apple/swift-log.git", .upToNextMajor(from: "1.6.0")),
